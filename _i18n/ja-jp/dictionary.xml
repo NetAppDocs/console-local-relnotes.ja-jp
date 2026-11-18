@@ -40,50 +40,17 @@
   <block id="dd490b81914dd945601e442a41cb4222" category="sidebar">NetAppコミュニティ</block>
   <block id="dcf4ee5c8f297d1f5e0da7b22e359023" category="sidebar">最近の変更点</block>
   <block id="76c3536921b70f0616becde2e9340a54" category="doc">ONTAP ボリュームワークロードの機能強化</block>
-  <block id="cd11b988c9f7b5a4f534d244c8f742a8" category="inline-link">ONTAP ボリュームワークロードの保護の概要</block>
-  <block id="cb64e7530a451b6a29edd3427495ec90" category="paragraph">ONTAP ボリュームワークロードの保護の詳細については、<block ref="c12abefe1b46a590752410462324e2ee" category="inline-link-rx"></block>を参照してください。</block>
   <block id="c1389306eef9d4289001dc6323eecb0c" category="section-title">Hyper-V ワークロードの機能強化</block>
-  <block id="558e5aec99d772eb277c493188d3c607" category="section-title">VMwareワークロードの機能強化</block>
-  <block id="79d4e4bc94bda2b257f4190786069be1" category="inline-link">VMware ワークロードの保護の概要</block>
-  <block id="c54d53d5c9b9527bb4d1e1020b2a04ec" category="paragraph">VMwareワークロードの保護の詳細については、<block ref="81bdea79654f29d88dbffb87457fe1f5" category="inline-link-rx"></block>を参照してください。</block>
   <block id="27f6ebf60d74cce9ba572615629e4416" category="doc">Kubernetes ワークロードの機能強化</block>
   <block id="23a8c2c2f00449fb258432bb555df792" category="paragraph">今回のリリースでは、Kubernetesワークロードに以下の機能強化が導入されました。</block>
-  <block id="c3c3199204503d3bbd5d4dce7eabf238" category="inline-link">Kubernetes ワークロードの保護の概要</block>
-  <block id="9758775529e1c89dcf89f573edce8344" category="paragraph">Kubernetesワークロードの保護の詳細については、<block ref="39b251948c54856304b175e405c21732" category="inline-link-rx"></block>を参照してください。</block>
-  <block id="2402a0b8d9aa0c3e1beaccf0071277cc" category="doc">NetApp Consoleローカル デプロイのご紹介</block>
-  <block id="258ea65dfbe28db96b93f873d22fbf91" category="inline-link">NetApp Console ローカル展開について学ぶ</block>
-  <block id="6ffc226d668d783acc3c710ae22bd61d" category="section-title">2026年8月10日</block>
-  <block id="64c0705ecd150a07e521638d5157a4ec" category="doc">一般的なNetApp Backup and Recovery の機能強化</block>
-  <block id="7700d007f970d2c042d61e3551aa039e" category="list-text">*NetApp Console ローカル展開のサポート*：このリリースの NetApp Backup and Recovery は、プレビュー ステータスの NetApp Console ローカル展開をサポートしています。</block>
-  <block id="ce2f56e5c9015b28eb92d0581ad9a718" category="list-text">*90日間のジョブ保持*：Backup and Recovery では、ジョブモニター内のジョブ情報が90日間保持されるようになりました。</block>
-  <block id="e0ec2dc076093e707f6f4a129c330a5e" category="paragraph">今回のリリースでは、VMwareワークロードに以下の機能強化が導入されました：</block>
-  <block id="1a83c2d5d73015e6e971eff46d37e9d8" category="list-text">*SAN VM の代替場所への復元サポート*：SAN ベースの VM バックアップを代替場所に復元できるようになりました。</block>
-  <block id="b7bfbf5f47aa4163507ae71ed18f8b9f" category="list-text">*複数バックアップの削除に対応*：複数のバックアップを一度に削除できるようになりました。</block>
-  <block id="c67660fa166ae58260874bbf6f9c5e4a" category="list-text">*エアギャップされたリソースのプレビューサポート*：NetApp Console のローカルデプロイメントで NetApp Backup and Recovery を実行している場合、エアギャップされた Kubernetes リソースを検出、保護、および復元できます。この機能は今回のリリースではプレビュー版です。</block>
-  <block id="d1c241263c19a21db56b6d9aaeb83ca1" category="paragraph">今回のリリースでは、ONTAP Volumes ワークロードに以下の機能強化が導入されました。</block>
-  <block id="3c8fad259371a43b707a7a3c64b147f6" category="list-text">*Backup and Recovery をアクティブ化せずに ONTAP システムとボリュームを検出*：Backup and Recovery をアクティブ化しなくても、システムとボリュームを検出できるようになりました。</block>
-  <block id="d84803ce394c9284844fcf1a08967ee4" category="paragraph"><block ref="a11bdddbf642d1f60f3b9997ef8c00d9" category="inline-link-rx"></block>。</block>
   <block id="d649bc1632422c59f70f207f44b9bd46" category="paragraph">今回のリリースでは、Hyper-Vワークロードに以下の機能強化が導入されました。</block>
-  <block id="f24ced363c199d867c90ec2cb7734252" category="paragraph">*オブジェクトストレージのバックアップを別の場所に復元する*：Hyper-V の仮想マシン、ファイル、フォルダーをオブジェクトストレージから別のストレージ場所に復元できるようになりました。</block>
   <block id="9836134eb11f1353834ea33101d25681" category="inline-link">Hyper-VワークロードをNetApp Backup and Recoveryで保護する方法について説明します</block>
   <block id="02b4e2b0b1ffdd4b0919e2e3430f47a2" category="paragraph">Hyper-Vワークロードの保護に関する詳細は、<block ref="ff9e4811de6c06d1343d50a5a2fb4ef4" category="inline-link-rx"></block>を参照してください。</block>
-  <block id="d7a71b14f458c01c992ae6ab1d9419fb" category="list-text">*Trident Protect 26.08*：このリリースには Trident Protect 26.08 が含まれます。</block>
-  <block id="a246bba4bc1bf6be5dbc5f0eef6fa916" category="list-text">*バックアップの再試行*：Kubernetes 保護ポリシーの詳細設定で、バックアップの再試行を有効にし、再試行回数と再試行間隔を設定できるようになりました。</block>
-  <block id="af4a914ceb04d24e26988f7034d17a6a" category="list-text">*部分的なバックアップの成功*：Kubernetes の保護ポリシーの詳細設定で、個々のリソースが失敗した場合でもバックアップを継続するように構成できるようになり、バックアップジョブが部分的に成功した状態として完了できるようになります。これにより、バックアップ操作中に一部のリソースが失敗した場合でも、バックアップされたリソースを復元することができます。</block>
-  <block id="51d0bd2fc2cb031a5bd97ec4521df850" category="list-text">*「crash consistent state（障害など予期しないシャットダウン時と同様）」の状態およびVM一貫性のバックアップ*：Backup and Recovery for NetApp Consoleサービスで、「crash consistent state（障害など予期しないシャットダウン時と同様）」の状態またはVM一貫性のバックアップやスナップショットを作成する保護ポリシーを設定できるようになりました。また、保護処理中にVMのフリーズを実行する方法をカスタマイズすることもできます。</block>
-  <block id="f1aeeb7adfac5302d8957879854e8855" category="list-text">*ConsoleエージェントのIPアドレス変更時のKubernetesクラスターの再接続*：Backup and Recovery for NetApp Consoleサービスでは、エージェントのIPアドレスが変更された場合に、クラスターをそのConsoleエージェントに再接続できるようになりました。</block>
-  <block id="137aac5acf6a89b5f2b8d01617331ec5" category="list-text">*クラスターを新しいコンソールエージェントに移行する*：NetApp Backup and Recovery コンソールサービスでは、元のエージェントが故障または削除された場合に、クラスターを新しいコンソールエージェントに移行できるようになり、アプリケーションの保護が中断なく継続されます。</block>
   <block id="5bac8342d3d15811fd4569a62898855c" category="inline-link">NetApp Backup and Recoveryを使用したKubernetesワークロードの保護について説明します</block>
   <block id="9768ac88d7eeb5d6d2192e590de89bb4" category="paragraph">Kubernetesワークロードの保護の詳細については、<block ref="1288e5e7d4fc4b4cb3f5e18b91f79147" category="inline-link-rx"></block>を参照してください。</block>
   <block id="c85cd7cc7711f70f8bc51d35495063e2" category="section-title">Oracle Databaseワークロードの強化</block>
-  <block id="1cab61c7413f41fbca96243cd9ae0d06" category="paragraph">今回のリリースでは、Oracle Databaseワークロードに以下の機能強化が導入されました：</block>
-  <block id="26d43fe933dfc83c3004371ec611ca0f" category="list-text">*プラガブルデータベース（PDB）の復元*：個々のプラガブルデータベース（PDB）および PDB テーブルスペースを、ポイントインタイムリカバリを含めて復元できるようになりました。</block>
-  <block id="ba1d750ea9570e1e14902f85cdd21fbd" category="list-text">*プラガブルデータベース（PDB）クローン*：既存のターゲットコンテナデータベース（CDB）に単一のPDBをクローンできるようになりました。また、コンテナデータベース全体をクローンする際に、PDBを除外することも可能です。</block>
   <block id="76665439cf119912213e2021a654bd03" category="inline-link">NetApp Backup and Recovery を使用した Oracle Database ワークロードの保護について学ぶ</block>
   <block id="883ef32320e466646eafa77fe6544695" category="paragraph">Oracle Databaseワークロードの保護の詳細については、<block ref="ceba14b704f10c1caedce91a9e3962ca" category="inline-link-rx"></block>を参照してください。</block>
-  <block id="7c3780c8bbc09e634d77ec9249acfb5c" category="section-title">2026年8月17日</block>
-  <block id="d2a0f46558d1ad15a1efcaa26aef1b39" category="inline-link">NetApp Console ローカル展開とNetApp Console SaaS およびプライベートモードの違いについて説明します</block>
-  <block id="fc43c258a671e0d243e8a95a48956300" category="paragraph"><block ref="a79ef635b40614d2cd5c555de517dd6f" category="inline-link-rx"></block>。</block>
   <block id="6c302dca9120d9212ecda9d1ad1f74c9" category="paragraph">今回のリリースでは、KVM、Hyper-V、およびVMwareワークロードに以下の機能強化が導入されました：</block>
   <block id="51b1f28526e9e7dfdb39548a8b5d4ac0" category="paragraph">*VM のスパンディスク保護*: CIFS 構成の場合、Backup and Recovery は、保護グループ内の各 VM に接続されているすべてのディスクを保護できるようになりました。これには、複数の ONTAP ボリュームまたは ONTAP ストレージシステムに分散したファイル（スパンディスク）と、単一の場所に限定されたファイルが含まれます。</block>
   <block id="1e62d1b5255654e86ebb8b223345252a" category="section-title">ONTAPボリュームワークロードの強化</block>
@@ -98,7 +65,6 @@
   <block id="1f5228fb8e4d751814a84ea17a1c4929" category="doc">一般的なNetApp Backup and Recoveryの機能強化</block>
   <block id="36d329847d8e5ae441cfdb0f4e5f6e2f" category="paragraph">*VM ホスト検出時の認証情報の選択*：KVM、Hyper-V、または VMware ホストを検出する際に、Backup and Recovery に既に追加済みの認証情報を使用できるようになりました。</block>
   <block id="ffe23fba63447ec89bcdd7bc0c48257f" category="section-title">Hyper-Vワークロードの機能強化</block>
-  <block id="8dbaebd91b282de2115c0933e53cc8b1" category="list-text">*バックアップよりも復元ジョブを優先*：ボリューム、ファイル、またはフォルダーを復元する際に、バックアップジョブよりも復元ジョブを優先できるようになりました。</block>
   <block id="419cd2b7ee4c4a768ccdb742a76a6d51" category="paragraph">*ダークサイトのサポートを改善しました*：ダークサイト向け NetApp Backup and Recovery では、NetApp Backup and Recovery と同じ ONTAP ボリュームデータ保護機能を提供するようになりました。今回の機能強化には、バックアップ、リストア、ジョブ管理サービスの更新、および新しいメタデータデータベースが含まれています。アップグレード中は、既存のデータベースデータが保持され、自動的に移行されます。アップグレード後、監査ログを確認して、移行が正常に完了したことを検証してください。ダークサイト向け NetApp Backup and Recovery は、ONTAP ボリュームワークロードのみをサポートします。</block>
   <block id="fc56ab1b23274c05b12ad0c8dc80ef1c" category="list-text">*クラスタおよび名前空間単位のロールベースアクセス制御（RBAC）*：Kubernetesクラスタの検出中に、新しいクラスタに関連付けるプロジェクトまたはフォルダを選択することで、リソースへのアクセスを制御できます。アクセス制御のために、特定の名前空間を登録することもできます。これにより、クラスタレベルまたは名前空間レベルで、よりきめ細かなアクセス制御が可能になります。</block>
   <block id="f7afeeafbf15177ad50522c2abcfb502" category="paragraph">*コンソールロールベースアクセス制御（RBAC）サポート*：Hyper-V、KVM、VMware ワークロードは、RBAC 向け NetApp Console フレームワークをサポートするようになり、個々の Hyper-V、KVM、または VMware ホストへのアクセスを管理できます。</block>
@@ -145,4 +111,10 @@
   <block id="ce6934326bbfd4652849311e1ed89fe6" category="paragraph">今回のリリースでは、NetApp Backup and Recoveryで、すべてのワークロードに対して以下のライセンス機能強化が導入されます：</block>
   <block id="50913c9499a96938febd19de9c1bf895" category="inline-link">NetApp Backup and Recoveryのライセンスを設定する</block>
   <block id="83b090108fa1e810d92771b23b7b0267" category="paragraph">ライセンスの詳細については、<block ref="aa1a103ec550203513cdef85cd5672c0" category="inline-link-rx"></block>を参照してください。</block>
+  <block id="78ba94be34b62da6b3c55ab6428c64de" category="paragraph">今回のリリースでは、NetApp Backup and RecoveryでHyper-Vワークロード向けに以下の機能強化が導入されています：</block>
+  <block id="5a17a39de31b7b5832a689a22a0960d3" category="paragraph">*NetApp MetroClusterサポートの強化*：NetApp Backup and Recoveryは、スイッチオーバーまたはスイッチバック操作の前後において、NetApp MetroCluster構成のHyper-Vホストの保護をサポートするようになりました。</block>
+  <block id="3df1770bd78ab7f279534a4bc01e8279" category="inline-link">Hyper-Vワークロードの検出と管理</block>
+  <block id="3cb8f9712223b09ad73c450e0af0ea64" category="paragraph">NetApp MetroCluster構成でHyper-Vホストを保護する方法の詳細については、<block ref="665a91254fa4402bbc204875b0e6bd92" category="inline-link-rx"></block>を参照してください。</block>
+  <block id="844ae54d758df29e7d829704e13ec279" category="paragraph">Hyper-Vワークロードの保護に関する詳細は、<block ref="ae9a446e0ed2e2ae49be41b424784f6c" category="inline-link-rx"></block>を参照してください。</block>
+  <block id="e370f8f4d5db9e4f93257ac02adddec3" category="section-title">2026年11月9日</block>
 </blocks>
