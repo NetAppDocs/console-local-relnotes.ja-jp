@@ -127,4 +127,153 @@
   <block id="e32f3db58cd6a52e42519a253337192b" category="list-text">*ソースボリュームを選択する際の詳細情報*：ボリュームリストに、ボリュームタイプ、ボリュームスタイル、SnapLockタイプ、既存の保護、および保護の健常性が表示されるようになりました。「既存の保護」列は幅が広くなっているので、すべての保護インジケーター（スナップショット、レプリケーション、バックアップ）を確認できます。</block>
   <block id="915ff3f4971afffdc671ac4bb1e52630" category="section-title">2026年11月23日</block>
   <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*Azure China North 3リージョンでホストされているボリュームの保護のサポート*：Azure China North 3リージョン（21Vianet）のAzure BlobストレージにONTAPボリュームをバックアップできるようになりました。このサポートは、Cloud Volumes ONTAPシステムとオンプレミスONTAPシステムの両方に適用されます。商用AzureおよびAzure Governmentリージョンに変更はありません。</block>
+  <block id="f8a608ad9b8151d28cef8c989fc88592" category="doc">管理機能</block>
+  <block id="1ee8f5ccba3d89ca6c07d13586f1560e" category="paragraph">管理機能を使用すると、アクセス、ネットワーク接続、監査、サポートデータ、移行、VMなどを含む、NetApp Consoleのローカル展開のセットアップ、保護、および保守を行うことができます。アップグレードを行う前に、受信ポートの変更内容を確認してください。ブロックされたポートへの接続は機能しなくなります。</block>
+  <block id="8e17c7782364f702e18ff6a32ffe8f5d" category="section-title">Consoleオペレーションロールを使用してシステム設定へのアクセスを制御する</block>
+  <block id="08fd8f01ebc0717f1b528ccfa7f153fb" category="inline-link">Consoleオペレーション関連の役割について学ぶ</block>
+  <block id="292c4f611d82559fecafe427e3cd49c4" category="paragraph">NetApp Consoleのローカル展開における「Console」&gt;「System configurations」ページで、設定を構成するユーザーと表示のみを行うユーザーを制御できるようになりました。Console運用管理者が設定を構成し、Console運用ビューアーは変更を加えずに設定を確認します。<block ref="e87e37afcf08a6ca3f2709b9a607dabf" category="inline-link-rx"></block>。</block>
+  <block id="7cb7bf88960c96375e181b80cd8fa6aa" category="section-title">メンバーの追加と役割の割り当てを1ページで行えます</block>
+  <block id="e9597070609b48004748c351348e14e4" category="inline-link">メンバーの追加とロールの割り当てについて</block>
+  <block id="7dd022f20c92177733544846d476b4fb" category="inline-link">メンバーアクセスの管理について</block>
+  <block id="e86fcaff07541597e94d4050c9a25cfa" category="paragraph">新しいユーザーがより迅速にアクセスできるように、NetApp Consoleのローカル環境の1つのページからメンバーを追加してロールを割り当てることができるようになりました。ロールのカテゴリではなく、検索可能な1つのロールリストから選択します<block ref="835e635b021c8ebbe3264bbf7221c175" category="inline-link-rx"></block>および<block ref="ef2f1083bdddeee3289b89d92d014aa5" category="inline-link-rx"></block>。</block>
+  <block id="e7be50486d6ed37bbc34b92e023e9203" category="section-title">Active Directoryグループに役割を割り当てる</block>
+  <block id="15fe08ef157f7539cb250da59131a49c" category="inline-link">Active Directoryグループの役割について学ぶ</block>
+  <block id="1e752c3555b51359d494aef8fe006c22" category="inline-link">Active Directoryとの統合について学ぶ</block>
+  <block id="cbcc8636b0b5e5bdd8daf1db19c3df9a" category="paragraph">NetApp Consoleのローカル展開でActive Directoryグループをフェデレーショングループとして追加し、組織、フォルダ、またはフリートレベルでアクセスロールを割り当てることで、ディレクトリベースのチームをより迅速にオンボーディングできるようになりました。<block ref="c2105ce58f6cd22a0ed268e5a0b736e5" category="inline-link-rx"></block>および<block ref="dcd48404039d6e90e583ce42b5a456ac" category="inline-link-rx"></block>。</block>
+  <block id="050861555c45df44ce03a8161a6d1246" category="section-title">複数のドメイン コントローラで認証機能を維持する</block>
+  <block id="daaab713ee7e8d740ee73d656334bcbe" category="paragraph">プライマリ ドメイン コントローラに障害が発生した場合でも、NetApp Consoleのローカル展開でディレクトリ認証を引き続き利用できるように、バックアップ ドメイン コントローラを追加できるようになりました。また、UPNまたはBind DNを使用して接続したり、ディレクトリ検索を特定のOUに制限したり、Active Directory統合を削除せずに更新したりすることもできます。<block ref="dcd48404039d6e90e583ce42b5a456ac" category="inline-link-rx"></block>。</block>
+  <block id="c5dfedcfba2455266e12ef6f6c53eb9f" category="section-title">Active Directoryの障害発生時にもアクセスを維持する</block>
+  <block id="db91fef321c63ada41144d503ad77aed" category="inline-link">ローカル管理者ユーザーについて</block>
+  <block id="ec569107fc782efa10da677bb609e371" category="paragraph">Active Directoryが利用できない場合、または組織管理者がいない場合に、ローカル管理者ユーザーを有効にして、NetApp Consoleのローカル環境への緊急アクセスを維持できるようになりました。障害発生時にユーザーを管理し、ロールを更新するために使用します。<block ref="7badcaad4f2844e33466dc9ae4b69f5b" category="inline-link-rx"></block></block>
+  <block id="b4358b02a9f163c87da1a01264109625" category="section-title">送信トラフィックをプロキシ経由でルーティングする</block>
+  <block id="424593ff13f74e5f93039816ee96c32f" category="inline-link">プロキシ サーバの構成について</block>
+  <block id="dbc994f7c820563e7b6436256b4919dd" category="paragraph">NetApp Consoleのローカル展開からのアウトバウンドインターネットトラフィックが組織のネットワークポリシーに従うように、明示的または透過的なプロキシ サーバを設定できるようになりました。<block ref="07558127404bc9ab361b6861ce1b69d4" category="inline-link-rx"></block></block>
+  <block id="38126b0178da4e0a43f0df630528ea09" category="section-title">CA署名付き証明書で接続を保護する</block>
+  <block id="215fe504e565ace3dcd6beab6077261e" category="inline-link">CA署名付きHTTPS証明書について</block>
+  <block id="e82177644201091de0eb542860bf67f7" category="paragraph">接続が組織のセキュリティポリシーに準拠するように、NetApp Consoleのローカル展開用にCA署名付きHTTPS証明書をインストールできるようになりました<block ref="d4d217f447e015f6195866ff1ff1d5d9" category="inline-link-rx"></block>。</block>
+  <block id="577450cfdbe40adb86f62e7cd1052921" category="section-title">監査ページでConsoleアシスタントのワークフローを確認する</block>
+  <block id="224a53836ed826f196afab0e62378030" category="inline-link">Consoleアシスタントのワークフローのレビューについて</block>
+  <block id="ac9af2b46c2d51dc52a1a60546819847" category="paragraph">他の監査対象アクションとともに、NetApp Consoleローカル環境の監査ページでConsoleアシスタントのワークフローを確認できるようになりました。ワークフローを展開して、システムの推奨事項などの詳細を確認します。<block ref="a9f162a34f10c4778a153ba661d5da44" category="inline-link-rx"></block>。</block>
+  <block id="f2f4f81a65ada20df313ab59aa5eb5a9" category="section-title">相関IDを使用してアクションからONTAPの変更をトレースする</block>
+  <block id="e896cb07f57df2295d83b300439d9537" category="inline-link">ConsoleのアクションをONTAPにトレースする方法について</block>
+  <block id="7b6085e9ae014c900f0a7e42815e35d8" category="paragraph">NetApp Consoleのローカル展開でのアクションから、それがもたらしたONTAPの変更までを追跡できるようになりました。Consoleのローカル展開では、監査イベント、ONTAP監査ログ、および変更されたONTAPオブジェクトのコメントに1つの相関IDが追加されるため、SIEMツールで1つのタイムラインを構築できます。<block ref="7a79d97d7ded8e44e86d468f3f943869" category="inline-link-rx"></block></block>
+  <block id="08b47c7d33544e42103f8b6eb8824201" category="section-title">監査ログをWebhook宛先にエクスポートする</block>
+  <block id="010d658ce881c0f74d4b5c13304447a8" category="inline-link">監査ログのエクスポートについて学ぶ</block>
+  <block id="bc12513c8cb3a7b54b69d49275bc3d81" category="paragraph">NetApp ConsoleのローカルデプロイメントからWebhookの宛先に監査ログをエクスポートできるようになりました。これにより、記録されたアクションに注意が必要な場合に、外部アプリケーションからチームに通知したり、レビューワークフローを開始したりできます。<block ref="8ccfaf27e86837f5d2d3f67bf88ba582" category="inline-link-rx"></block>。</block>
+  <block id="e3749f4c91ea71e072329af954b61a7a" category="section-title">AutoSupportがNetAppサポートにログとアラートを送信するタイミングを変更する</block>
+  <block id="64bbb89707268ca4ecbd54198eb59e38" category="inline-link">AutoSupport構成について学ぶ</block>
+  <block id="b504b6e8df0e1737dec8e4e0ec05836b" category="paragraph">NetApp Console のローカル展開で AutoSupport の設定を確認し、ストレージ システムのログとアラートを NetApp サポートに送信するタイミングを変更できるようになりました。AutoSupport はデフォルトで有効になっています。<block ref="7f45c31d350d3b84482ef5012f585df8" category="inline-link-rx"></block>。</block>
+  <block id="294d43e584c65d71669844628f39a0d6" category="section-title">アップグレードする前に、ブロックされている受信ポートから接続を移動してください</block>
+  <block id="479f5b79ea8f835a8ca2c383098ad079" category="inline-link">NetApp Consoleのローカル展開用ネットワークポートについて</block>
+  <block id="b87bab459653cda8b9ac9a2bf1e83cc1" category="paragraph">リリース5.1.0では、TCPポート22、443、および6443を除く、NetApp Consoleのローカル環境へのすべての受信トラフィックがブロックされます。WebインターフェイスにTCPポート9083を使用するなど、他のポートを使用する統合は、インストールまたはアップグレード後に機能しなくなるため、アップグレードする前に、ポート443のHTTPSなど、許可されたポートに変更してください。<block ref="29b122acceece5f0b7a5e7161d2dbafd" category="inline-link-rx"></block>。</block>
+  <block id="e9cfc6fc50b59a87e2895e280a551232" category="section-title">Active IQ Unified Managerからの移行</block>
+  <block id="fdc609c4afe680826af3d7c953e302ab" category="inline-link">移行計画について</block>
+  <block id="f33a08416e0671f5fc1ce54207ff8527" category="inline-link">Unified Managerからの移行について学ぶ</block>
+  <block id="e895e9c0b7655441a6b2919a780b5bae" category="paragraph">1回のガイド付き移行で、Active IQ Unified Managerのクラスタ、ユーザ、設定をNetApp Consoleのローカル環境に移行し、90日分の履歴データをインポートしてトレンドを維持できるようになりました。<block ref="b916542514db04f93fe1c7f1e9c377d8" category="inline-link-rx"></block>および<block ref="5ee4b8b21ccc2fef2515de6b5f076289" category="inline-link-rx"></block>。</block>
+  <block id="40133cf27ca82562c5229674846478f2" category="section-title">展開サイズを選択し、後で増やす</block>
+  <block id="92212e588a562273bb6807d06fea0bc8" category="inline-link">OVAからのインストールについて</block>
+  <block id="f8b60c1349857bb1ab57d59855d09fdd" category="inline-link">VMサイズを増やす方法について</block>
+  <block id="8f53a497d16b02c4353df0cab5bf72cb" category="paragraph">管理予定のストレージシステムの数に基づいて、NetApp Consoleローカル展開をインストールする際に、小、中、大の展開サイズを選択できるようになりました。環境の拡大に合わせてサイズを大きくすることはできますが、小さいサイズに戻すことはできません。<block ref="b1192597e3d07b7db5017eaca09b92a8" category="inline-link-rx"></block>および<block ref="dff33b25d0f55b9cb4bf16cacb5ce39c" category="inline-link-rx"></block>。</block>
+  <block id="058a54755e3d4b02e2a62b9a7c73b53f" category="section-title">ポッドとサービスネットワークのCIDRを変更する</block>
+  <block id="c0941033059e665b16379efffee88598" category="inline-link">ポッドとサービスネットワークのCIDRを変更する方法を確認します</block>
+  <block id="555c93a7198d801b1763f2a4bc6cacdb" category="paragraph">デフォルトの範囲がネットワークと競合する場合、メンテナンスコンソールからNetApp Consoleのローカル展開の内部ポッドおよびサービスネットワークの範囲を変更できるようになりました。この変更によりVMが再起動されるため、ダウンタイムを計画してください。<block ref="b71c709f52c9809d294c17b2926895e7" category="inline-link-rx"></block>。</block>
+  <block id="566ccd27e9d21ed0e7f05024df798f41" category="section-title">VMリソース、証明書の有効期限切れ、構成変更の失敗に関するアラートを受け取る</block>
+  <block id="9cee24f57123c411bc9f7bf324a0d4be" category="inline-link">ConsoleローカルデプロイのVMアラートについて</block>
+  <block id="5c8800ee3f70d88c73ec1a781731ee83" category="paragraph">NetApp Consoleのローカル環境に導入されたVMのCPU、メモリ、ディスクスペースが不足していることを確認できるようになったため、サービスが低下したり停止したりする前にリソースを追加できます。また、TLS証明書の有効期限が近づいた場合や、プロキシや導入サイズの変更などの構成変更が失敗した場合も、アラートページに表示されます。<block ref="2d4092515a652b7297008165fc99ec1b" category="inline-link-rx"></block>。</block>
+  <block id="19ef0a17169127e5e199d0bb3b699667" category="section-title">ストレージ管理機能</block>
+  <block id="f61b88feeda5d40c147a5f5b768d1110" category="paragraph">ストレージ管理機能を使用すると、Consoleローカル展開が管理するストレージシステムの追加、プロビジョニング、監視、保護を行ったり、それらのアラートやイベントに対応したりすることができます。</block>
+  <block id="3d29b5d6df7c686420c77974bdab4d3a" category="section-title">ストレージロールを使用して通知を管理します</block>
+  <block id="260f6136c7d4aaafed58f767d5b36b80" category="inline-link">ストレージロールのアクセス許可について</block>
+  <block id="23fb9bb9ee29c7e3c7f8805b1bfaf130" category="inline-link">通知ルールについて</block>
+  <block id="e957d330ed49c64888ee25b0146762b3" category="paragraph">ストレージ管理者は、NetApp Consoleのローカル環境でアラート通知ルールを表示、作成、変更、削除できるようになりました。ストレージビューアは、ルールを変更することなく通知を表示できます。<block ref="eebda3633b28ebaa294ea241954fa76d" category="inline-link-rx"></block>および<block ref="8e28aafb71e169d9cec6a622dfa3078e" category="inline-link-rx"></block>。</block>
+  <block id="c31ee14fd481b4edb8b96c38d89ace4d" category="section-title">アラートと併せてイベントを表示する</block>
+  <block id="d4567951b020b00b85b1dd539b8fea66" category="inline-link">イベントの表示について</block>
+  <block id="81f5a9e00e54dc57b6145f4da8acd349" category="inline-link">アラートとイベントについて学ぶ</block>
+  <block id="bb7825245247ab794a6d5dfeda08488c" category="paragraph">アラート概要ページの「イベント」タブで、自動ボリュームサイズ変更やAutonomous Engineの動作などのイベントのライブフィードを、ステートフルアラートとは別に確認できるようになりました。<block ref="903f8ba8c8b1f14265dc9bfa8968b275" category="inline-link-rx"></block>および<block ref="fe7468c5077598b8ffda28852c4100f1" category="inline-link-rx"></block>。</block>
+  <block id="a55de3d646751c880d64f40a29007c82" category="section-title">アラート、イベント、またはその両方の通知をルーティングする</block>
+  <block id="58665fb716c8a87e96ff413837c10c1d" category="inline-link">通知ルールの設定について学ぶ</block>
+  <block id="15bb8546b310889a8bb69ec973363657" category="paragraph">アラート、イベント、またはその両方に一致する通知ルールを作成できるようになり、条件はフリート、システム、またはストレージクラスに限定できます。これにより、ジョブ完了などの運用イベントを、アラートに使用しているのと同じ通知チャネルを通してルーティングできます。<block ref="c292fe9886ef10a841cf07798332d3ff" category="inline-link-rx"></block>。</block>
+  <block id="4213ca987b822956b4463ebe7e87f004" category="section-title">アラートモニターの確認とカスタマイズ</block>
+  <block id="22a4f5b41823e3ef1367d7dc5dcd98cf" category="inline-link">アラートおよびイベントモニターについて</block>
+  <block id="cb444d0d8e058359bbb37138c33c0279" category="paragraph">NetApp Consoleローカル展開の「モニター」ページで、NetAppが提供するすべてのアラートモニターとイベントモニターを確認できるようになりました。アラートモニターを有効または無効にしたり、しきい値を調整したりできます<block ref="afdb93193436f24f2754b8e92dd9c132" category="inline-link-rx"></block>。</block>
+  <block id="e0d5ccb61335e2b89568cf77bf531704" category="section-title">フリートインベントリ全体の保護と正常性を監視します</block>
+  <block id="2a9328b03dc073e898753f8d7555ec70" category="inline-link">インベントリを使用したフリートの監視について</block>
+  <block id="ef6a49aeb2fbc2184a031dbc8e687665" category="paragraph">これで、フリート全体の保護範囲と関係性の健全性を確認したり、システム、SVM、ボリュームなど全体にわたるハードウェアと運用状況を監視したりできるようになりました。新しい保護ビューとヘルスビューが、NetApp Consoleローカル環境のフリートインベントリにある容量、パフォーマンス、セキュリティの各ビューに加わりました。<block ref="9f37add5377464af27b1d269e4808f0d" category="inline-link-rx"></block></block>
+  <block id="2e17bc958f6a5c2b92c6fe29ea652b06" category="section-title">ラベルを使用してストレージにタグ付けし、整理する</block>
+  <block id="a0aa3b4f9d191af4ac6fe34a03dbfafb" category="inline-link">ラベルについて学ぶ</block>
+  <block id="8286b0be90972af55eb7d1285cdfb574" category="paragraph">ラベルカタログと組織全体のラベル付けルールを作成し、検出時またはプロビジョニング時にシステム、SVM、ボリューム、LUNにラベルを手動で適用できるようになりました。カタログを管理するにはラベル管理者ロールを、ラベルを適用するにはラベルユーザーロールを割り当ててください。<block ref="101b2994f8d06499d3a59ecdb1842e7f" category="inline-link-rx"></block>。</block>
+  <block id="d1c385cc27324f9b04c81c1ab80a7635" category="section-title">ストレージをプロビジョニングする際に、システム推奨事項を取得する</block>
+  <block id="ffbd49404635d506378cb78828981db4" category="inline-link">ストレージのプロビジョニングについて学ぶ</block>
+  <block id="7f23b39c7d2a0a1c871d8645079848cd" category="paragraph">ストレージクラスを指定してボリュームまたはLUNをプロビジョニングする際に、ストレージクラスのポリシーとの適合度に基づいてランク付けされた、推奨システムの上位から選択できるようになりました。ボリュームとLUNの作成はバックグラウンドジョブとして実行されるようになり、開始時、完了時、または失敗した際に通知が届きます。<block ref="b7982b4f08da6438ba647cca592f7c2a" category="inline-link-rx"></block>。</block>
+  <block id="91c74974153510715ee25cc1f92d2603" category="section-title">ストレージクラスを既存のボリュームに関連付ける</block>
+  <block id="0d0642f2a49ea1c6a80410fb242c7cc0" category="inline-link">ストレージクラスをボリュームに関連付ける方法について</block>
+  <block id="cf50d53dfc13356d113f6ad474a0a9e4" category="paragraph">NetApp Consoleのローカル展開で、既存のボリュームのストレージクラスを関連付け、変更、または削除できるようになりました。これにより、ボリュームはそのクラスに基づいて監視されます<block ref="1d76f6ab253b70bff54152821f109786" category="inline-link-rx"></block>。</block>
+  <block id="55feb2c1b6ebf5802fc04b44adb8b3f7" category="section-title">ストレージクラスのずれに対する自動修正を有効にする</block>
+  <block id="736bf42d54d6d706febecdc648930b74" category="inline-link">ストレージクラスのドリフトの修復について</block>
+  <block id="6f3442c8bd53316caddb3e5a2ef3cefd" category="paragraph">システム定義のストレージクラスで自動修正を有効にできるようになりました。これにより、一致するドリフトアラートが発生した際に、NetApp Consoleローカル展開によって、想定される自動拡張またはSnapshotポリシーの設定がリストアされます。<block ref="e03e1b5269de379452f2ce50e528ce2d" category="inline-link-rx"></block></block>
+  <block id="51d3858d115054709ed659e70da0de60" category="section-title">StorageGRIDおよびEシリーズシステムを追加する</block>
+  <block id="adf18a387ba8f848ab8d5704f38a18f5" category="inline-link">システムの追加について学習する</block>
+  <block id="4801f431b452f7416e5a2ca91e0fdbb8" category="paragraph">同じガイド付きのシステム追加フローを使用して、オンプレミスのONTAPクラスタに加えて、StorageGRIDおよびEシリーズシステムをNetApp Consoleのローカル展開に追加できるようになりました。<block ref="e6d8617cd343473a5c9f3ad433f8a93d" category="inline-link-rx"></block>。</block>
+  <block id="8c7129536a7a20d2eef949799bf58ad6" category="section-title">アラートをグループ化して一括修復する</block>
+  <block id="4cb2fd0e49e193363c34815a9efa86fe" category="inline-link">アラートの修復措置について学ぶ</block>
+  <block id="3e122e18da94f5733da18a7b0fecae00" category="paragraph">「修正可能なアラート」タブから、アラートルールごとにグループ化されたアラートを確認し、各アラートを個別に処理する代わりに、グループ全体に対して単一の修正措置または却下措置を適用できるようになりました。<block ref="9aec00b5ed76884a83905313aa93bfa4" category="inline-link-rx"></block>。</block>
+  <block id="55ade3d27d91fd25357b9f15337e59f3" category="section-title">ホームページで修復可能なアラートグループを検索する</block>
+  <block id="5519ade14fb63485514347c092defb23" category="inline-link">ホームページの指標について</block>
+  <block id="abc7a43a6c8a481da82704a564c88af6" category="paragraph">NetApp Consoleローカル展開のホームページから直接修復可能なアラートグループを確認できるようになりました。このリストは、「推奨される修復策」カードに代わるものです。<block ref="9b3f2d86c2480a1944b14aed4d014fc9" category="inline-link-rx"></block></block>
+  <block id="d0fdead67c69c49018071a1c7b045824" category="section-title">ONTAPアップグレードの計画と監視</block>
+  <block id="d5e67ad9e9a84a282caee216233369b4" category="inline-link">ONTAP アップグレードについて学ぶ</block>
+  <block id="d80a9faa1edf559bb1b35fe4ab380f45" category="inline-link">アップグレードの監視について</block>
+  <block id="8cf17fdbe26306c194bceceec3b4c792" category="paragraph">Upgradesダッシュボードから、フリート全体のアップグレードの準備状況、CVEの露出、ONTAPバージョンの分布を確認し、自動化された事前チェックと事後チェックを使用して単一システムのアップグレードを計画できるようになりました。進行中のアップグレードを追跡し、フリート全体のアップグレード履歴を確認します。ONTAPのアップグレードは、NetApp Consoleのローカル環境への導入<block ref="186a78527b5ea0803f5e5c4bf8a2b907" category="inline-link-rx"></block>および<block ref="fc5a0ca62465b9bc7edfa1cd129293e1" category="inline-link-rx"></block>におけるテクノロジプレビューです。</block>
+  <block id="9fe37e8d0c7d3658ae6e1361a91ef2a3" category="section-title">MetroClusterフリート関係の監視</block>
+  <block id="df30499d29b03188ec06821a828b9a00" category="inline-link">MetroClusterフリートサポートについて</block>
+  <block id="5463caf252f8a1e28e267008e8ec5f2f" category="paragraph">他の保護関係と同じフリートビューで、ONTAP MetroClusterの保護関係とその健常性を追跡できるようになりました。<block ref="91525d35bf40f2c8b01170b1f3a3c0e5" category="inline-link-rx"></block></block>
+  <block id="8afe192589869dcf7f31ef3c919340eb" category="section-title">EシリーズおよびStorageGRIDのアラートの監視</block>
+  <block id="713ceae517dbd9b4bc19b7748f6aea31" category="inline-link">Eシリーズのアラートについて</block>
+  <block id="47bfe166a13ec27b03af9b25e8148268" category="inline-link">StorageGRIDアラートについて学ぶ</block>
+  <block id="a7d039639ec0232a971b726d9b913536" category="paragraph">ONTAPおよびNetApp Backup and Recoveryのアラートと同じアラートページで、NetApp Consoleのローカル環境にあるEシリーズおよびStorageGRIDのアラートを監視できるようになりました。各アラートには深刻度と影響範囲が含まれており、これらのアラートを通知ルールに含めることができます。<block ref="c407bf1302991c48adf0b88c7c89eec9" category="inline-link-rx"></block>および<block ref="5ac284fca59283bf8cc67ea2724d1484" category="inline-link-rx"></block>。</block>
+  <block id="d115985d0e9cb53bdab7599089d965be" category="section-title">メトリクス、プロビジョニング、およびONTAP管理にConsoleアシスタントを使用する</block>
+  <block id="d5fc4106714e4828d2904733226a81fc" category="inline-link">サポートされているコンソールアシスタント操作について</block>
+  <block id="51c810a679a91a686c0add4faf680c15" category="paragraph">NetApp Consoleのローカル展開でConsoleアシスタントを使用して、容量とパフォーマンスのメトリックを分析し、プロビジョニングの推奨事項を取得したり、ボリューム、LUN、CIFS/SMB共有をプロビジョニングしたり、サポートされているONTAP管理操作を実行したりできるようになりました。利用可能な操作は、お客様のロールによって異なります。Consoleアシスタントはテクノロジプレビュー版です。<block ref="1cafa0067633f377283b377f244666c4" category="inline-link-rx"></block>。</block>
+  <block id="9486564bf3e93ad4ccf784cbb6ba5ac3" category="section-title">Consoleアシスタントが確認なしで実行する処理の量を制御します</block>
+  <block id="b3f4bdf77350568247ee23a004478eb0" category="inline-link">Consoleアシスタントがアクションを実行する前に確認を求めるタイミングを選択する方法について説明します</block>
+  <block id="5d584f7349c0014ee0eb572e004047e7" category="paragraph">ConsoleアシスタントがNetApp Consoleローカル環境でどの機能を使用するか、およびそれぞれの自律性のレベルを選択できるようになりました。これにより、ストレージの変更に対してチームが必要とするレビューを確実に実施できます。「ストレージの分析」と「ストレージの管理」については、「オフ」、「新しいリクエストごとに承認を求める」、または「承認なしでアシスタントが処理を進めることを許可」を選択してください。Consoleアシスタントはテクノロジプレビュー版です。<block ref="84ef4be88a97ee9a5f7009adf0dea206" category="inline-link-rx"></block>。</block>
+  <block id="3e484a8f03db4434901cd900281b8924" category="section-title">データサービス機能</block>
+  <block id="82e9ca8f5d05430203ccf0997b9c5a09" category="paragraph">データサービス機能により、データを保護および復元するNetAppサービスがConsoleのローカル環境に導入され、各サービスを使用できるユーザーを制御するロールが提供されます。</block>
+  <block id="2163bfd097751fd168a95019c9bbbb4e" category="paragraph">Consoleローカル展開5.1.0には、以下のデータサービスバージョンが含まれています。</block>
+  <block id="df644ae155e79abf54175bd15d75f363" category="cell">製品名</block>
+  <block id="34b6cd75171affba6957e308dcbd92be" category="cell">version</block>
+  <block id="26f9b73dcb7d75b93bb9e3723ce4baad" category="cell">前回のリリースからの変更点</block>
+  <block id="cc6088539286339733631d73fb51774b" category="cell">NetApp Backup and Recovery</block>
+  <block id="3166695f5111bb49984dab9ce0b4fc77" category="cell">5.9.0</block>
+  <block id="a0f66fdbde042599d314470228f3ca6d" category="inline-link">NetApp Console ページの新機能</block>
+  <block id="8e7ca4dfa3832c945740947f90fd04b7" category="cell"><block ref="242543b3adc9f1f783214aa9997396f2" category="inline-link-rx"></block>に移動してください。</block>
+  <block id="19cbafc0246850c97323cac4fb786794" category="cell">NetApp Disaster Recovery</block>
+  <block id="d19eb187a7cd3e312e97d0d357da0464" category="cell">4.3.9</block>
+  <block id="f80eda857c05138074b68a18c2bd017b" category="inline-link">NetApp Disaster Recoveryページの新着情報</block>
+  <block id="7e65437cab8675b3bf8697b8e2e005eb" category="cell">Consoleローカル展開の初回リリースです。<block ref="71842d495847f4f1083f28799c46225e" category="inline-link-rx"></block>に移動してください。</block>
+  <block id="482624343846ddb29f750bcc754132ea" category="section-title">NetApp Disaster Recoveryを使用したVMwareおよびKubernetesアプリケーションの保護とリカバリ</block>
+  <block id="262fd34ac17fc3795ec399a2830aee77" category="inline-link">ディザスタリカバリの役割について</block>
+  <block id="67a4b4d0a88d7fc6b0ef85b232ef7613" category="inline-link">データサービスについて学ぶ</block>
+  <block id="8469c195211b885c3a4a06c9164b8118" category="paragraph">NetApp Consoleのローカル環境に導入されたNetApp Disaster Recoveryを使用して、VMwareおよびKubernetesアプリケーションを保護し、停止、障害、または計画メンテナンスのあとにリカバリできるようになりました。Disaster Recoveryのロールにより、誰がサービスを使用できるかを制御します。<block ref="81d23a0768e7e65fd0fb82b01c1ba0de" category="inline-link-rx"></block>および<block ref="588f6912530b04a4d4918457f4fa07c1" category="inline-link-rx"></block>。</block>
+  <block id="0dcaadda8d68cc74b07c19a6eb8bbf9e" category="section-title">NetApp Backup and RecoveryのAWSおよびAzureの認証情報を管理する</block>
+  <block id="62cb0af52eacb7fdaac21cdbfd8d84f1" category="inline-link">AWS認証情報について学ぶ</block>
+  <block id="1e2942e4091cbdd6e3ccf5482661bf65" category="inline-link">Azureの資格情報について学ぶ</block>
+  <block id="826c9df3d58bb0334902d5562fd13d82" category="paragraph">これで、NetApp Backup and Recoveryを、NetApp Consoleのローカル展開に保存されているAWSまたはAzureの認証情報を使用してクラウドバックアップターゲットに接続し、異なるアカウントやアクセス範囲ごとに個別の認証情報セットを管理できるようになりました。<block ref="d3a422dd72ea6785ca607d1fdbda22d4" category="inline-link-rx"></block> または<block ref="938a370b622d6d206c1d0051efc539b9" category="inline-link-rx"></block>。</block>
+  <block id="67ca9a0fbdb1bf4175c95f742faa5f47" category="doc">NetApp Consoleローカル展開GAリリースサポート</block>
+  <block id="098339c27d0be5b3f8fd9993cd80e708" category="paragraph">今回のリリースでは、NetApp Backup and Recoveryが、すべてのワークロードに対するNetApp Consoleローカル展開のGAリリースをサポートするようになりました。NetApp Consoleローカル展開は、お客様自身のインフラにインストールできるNetApp Consoleのスタンドアロン展開です。GAリリースでは、以下の新機能が提供されます：</block>
+  <block id="b91f291cb8c976137f88609b9cc73450" category="list-text">*バックアップターゲットとしてのAmazon S3*：FlexGroupボリュームを含むオンプレミスのONTAPボリュームをAmazon S3にバックアップし、それらのバックアップからリストアできるようになりました。新しいバケットを作成するか既存のバケットを使用し、DataLockを使用してバックアップを削除や変更から保護することができます。</block>
+  <block id="144e2fcf20ec794a4782201b99ebe190" category="list-text">*バックアップターゲットとしてのAzure Blob ストレージ*：FlexGroupボリュームを含むオンプレミスのONTAPボリュームをAzure Blob ストレージにバックアップし、そのバックアップからリストアできるようになりました。新しいストレージアカウントを作成することも、既存のアカウントを使用することもできます。</block>
+  <block id="434903ff47fd7731f2f6f83c72de31b6" category="list-text">*バックアップターゲットとしてのS3互換オブジェクトストレージ*：StorageGRIDおよびONTAP S3に加えて、オンプレミスのONTAPボリュームをWasabiやMinIOなどのサードパーティのS3互換オブジェクトストレージにバックアップできるようになりました。DataLock、アーカイブ、およびMetroCluster構成は、S3互換オブジェクトストレージではサポートされていません。</block>
+  <block id="793163208af6ed49102342cc707d204d" category="list-text">*AWSまたはAzureへのStorageGRIDアーカイブ*：低コストでの長期保存を目的として、古いStorageGRIDバックアップをAmazon S3（S3 GlacierまたはS3 Glacier Deep Archive）やAzure Blobストレージに階層化できるようになりました。</block>
+  <block id="a2d6553cbd29fbce765f60dd1752c33f" category="list-text">*AWS PrivateLinkサポート*：パブリックS3エンドポイントの代わりに、VPC内のプライベートS3インターフェイスエンドポイント経由でAmazon S3にバックアップトラフィックを送信できるようになりました。</block>
+  <block id="35b5807bec4382aaf4dbf481f0f91b54" category="list-text">*Azure Private Linkのサポート*：NetApp Backup and Recoveryでは、選択したサブネット内にストレージアカウント用のAzureプライベートエンドポイントを作成できるようになったため、バックアップトラフィックはプライベートネットワーク内に維持されます。</block>
+  <block id="1226814803f16fd6fa267c1b385b3e70" category="list-text">*プロキシサポート*：NetApp Backup and Recoveryは、NetApp Consoleのローカル環境で構成したプロキシ経由でクラウドトラフィックを送信できるようになりました。ログインの有無にかかわらず、明示的プロキシ、およびCA証明書を使用してTLSトラフィックを検査する明示的プロキシがサポートされています。透過型プロキシはサポートされていません。</block>
+  <block id="1f6abd17810c5eb72945cc33eeb38a8b" category="list-text">*ONTAP NFSボリューム上のインデックスカタログ*：ONTAP Volumes Search &amp; Restoreで使用されるインデックスカタログを、NetApp Consoleローカルデプロイメントクラスタのローカルストレージではなく、選択したONTAP NFSボリュームに保存できるようになりました。</block>
+  <block id="1fb13f11d46975ea7eb501507d354153" category="paragraph">NetApp Consoleのローカル展開では、Google Cloud Storageはバックアップ先としてサポートされていません。</block>
+  <block id="559d912b44ff1cafa5bcdee1d3a05238" category="inline-link">NetApp Console ローカルデプロイメントドキュメント</block>
+  <block id="5ee6a785963193c89bfa43f16cf1e165" category="paragraph">NetApp Consoleのローカル展開の詳細については、<block ref="e835725378f44b4c4e32afb093ffbc5e" category="inline-link-rx"></block>を参照してください。</block>
+  <block id="7d044ca02faad5d4a4e7a3b6689c21d9" category="section-title">Kubernetesワークロードの機能強化</block>
+  <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">今回のリリースでは、NetApp Backup and RecoveryでKubernetesワークロード向けに以下の機能強化が導入されました：</block>
+  <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*エアギャップされたリソースのGAサポート*：NetApp Backup and RecoveryをNetApp Consoleのローカル環境で実行している場合、エアギャップされたKubernetesリソースを検出、保護、復元できます。この機能はプレビュー版ではなくなり、今回のリリースで一般提供が開始されました。</block>
+  <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">2026年12月1日</block>
 </blocks>
