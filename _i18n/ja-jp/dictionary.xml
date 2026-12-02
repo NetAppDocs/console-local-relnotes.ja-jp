@@ -276,4 +276,6 @@
   <block id="bb9f5114df569c66d5678781a29f9c65" category="paragraph">リリース5.1.0では、TCPポート22、443、および6443を除く、NetApp Consoleのローカル環境へのすべてのインバウンドトラフィックをブロックします。Webインターフェイス用のTCPポート9083など、他のポートを使用する統合は、インストールまたはアップグレード後に機能しなくなるため、アップグレードする前に、ポート443のHTTPSなど、許可されたポートに変更してください。必要最低限のポートのみを開放しておくことで、セキュリティ体制を大幅に強化できます<block ref="29b122acceece5f0b7a5e7161d2dbafd" category="inline-link-rx"></block>。</block>
   <block id="5864a64e79490ca23067e45a1c9f4ddc" category="section-title">お客様のNetApp環境の規模に基づいてデプロイを選択してください</block>
   <block id="b5ae8c52170607368232c31be5358a47" category="paragraph">管理する予定のストレージシステムの数に基づいて、NetApp Consoleローカル展開をインストールする際に、小、中、大（プレビュー）の展開サイズを選択できるようになりました。環境の拡大に合わせてサイズを大きくすることはできますが、小さいサイズに戻すことはできません。<block ref="b1192597e3d07b7db5017eaca09b92a8" category="inline-link-rx"></block>および<block ref="dff33b25d0f55b9cb4bf16cacb5ce39c" category="inline-link-rx"></block>。</block>
+  <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">一般提供（GA）でサポートされるOracle Databaseワークロード</block>
+  <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Oracle Databaseワークロードのサポートはプレビュー状態ではなくなり、NetApp Backup and Recoveryで一般提供（GA）されるようになりました。</block>
 </blocks>
