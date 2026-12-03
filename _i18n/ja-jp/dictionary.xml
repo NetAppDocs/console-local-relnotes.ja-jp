@@ -128,7 +128,6 @@
   <block id="915ff3f4971afffdc671ac4bb1e52630" category="section-title">2026年11月23日</block>
   <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*Azure China North 3リージョンでホストされているボリュームの保護のサポート*：Azure China North 3リージョン（21Vianet）のAzure BlobストレージにONTAPボリュームをバックアップできるようになりました。このサポートは、Cloud Volumes ONTAPシステムとオンプレミスONTAPシステムの両方に適用されます。商用AzureおよびAzure Governmentリージョンに変更はありません。</block>
   <block id="f8a608ad9b8151d28cef8c989fc88592" category="doc">管理機能</block>
-  <block id="1ee8f5ccba3d89ca6c07d13586f1560e" category="paragraph">管理機能を使用すると、アクセス、ネットワーク接続、監査、サポートデータ、移行、VMなどを含む、NetApp Consoleのローカル展開のセットアップ、保護、および保守を行うことができます。アップグレードを行う前に、受信ポートの変更内容を確認してください。ブロックされたポートへの接続は機能しなくなります。</block>
   <block id="8e17c7782364f702e18ff6a32ffe8f5d" category="section-title">Consoleオペレーションロールを使用してシステム設定へのアクセスを制御する</block>
   <block id="08fd8f01ebc0717f1b528ccfa7f153fb" category="inline-link">Consoleオペレーション関連の役割について学ぶ</block>
   <block id="292c4f611d82559fecafe427e3cd49c4" category="paragraph">NetApp Consoleのローカル展開における「Console」&gt;「System configurations」ページで、設定を構成するユーザーと表示のみを行うユーザーを制御できるようになりました。Console運用管理者が設定を構成し、Console運用ビューアーは変更を加えずに設定を確認します。<block ref="e87e37afcf08a6ca3f2709b9a607dabf" category="inline-link-rx"></block>。</block>
@@ -272,10 +271,11 @@
   <block id="ef4afb9fbd9622825684307da6dfbba5" category="paragraph">NetApp Consoleのローカル環境にCA署名付き証明書をインストールして、組織のセキュリティポリシーを満たすことができるようになりました。<block ref="d4d217f447e015f6195866ff1ff1d5d9" category="inline-link-rx"></block></block>
   <block id="4158afd9f5288175c767479bf9e1ebf4" category="section-title">AutoSupportを有効にして、ログをNetAppサポートに送信する</block>
   <block id="5de3ad470dc41ab5e9b1710f25016cb1" category="paragraph">AutoSupportが利用可能になり、デフォルトで有効になっています。オンとオフを切り替えたり、NetAppサポートにログを送信する曜日と時間を選択したりできます。また、オンデマンドでAutoSupportメッセージを送信することもできます。<block ref="7f45c31d350d3b84482ef5012f585df8" category="inline-link-rx"></block></block>
-  <block id="bb9f5114df569c66d5678781a29f9c65" category="paragraph">リリース5.1.0では、TCPポート22、443、および6443を除く、NetApp Consoleのローカル環境へのすべてのインバウンドトラフィックをブロックします。Webインターフェイス用のTCPポート9083など、他のポートを使用する統合は、インストールまたはアップグレード後に機能しなくなるため、アップグレードする前に、ポート443のHTTPSなど、許可されたポートに変更してください。必要最低限のポートのみを開放しておくことで、セキュリティ体制を大幅に強化できます<block ref="29b122acceece5f0b7a5e7161d2dbafd" category="inline-link-rx"></block>。</block>
   <block id="5864a64e79490ca23067e45a1c9f4ddc" category="section-title">お客様のNetApp環境の規模に基づいてデプロイを選択してください</block>
   <block id="b5ae8c52170607368232c31be5358a47" category="paragraph">管理する予定のストレージシステムの数に基づいて、NetApp Consoleローカル展開をインストールする際に、小、中、大（プレビュー）の展開サイズを選択できるようになりました。環境の拡大に合わせてサイズを大きくすることはできますが、小さいサイズに戻すことはできません。<block ref="b1192597e3d07b7db5017eaca09b92a8" category="inline-link-rx"></block>および<block ref="dff33b25d0f55b9cb4bf16cacb5ce39c" category="inline-link-rx"></block>。</block>
   <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">一般提供（GA）でサポートされるOracle Databaseワークロード</block>
   <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">Oracle Databaseワークロードのサポートはプレビュー状態ではなくなり、NetApp Backup and Recoveryで一般提供（GA）されるようになりました。</block>
   <block id="641a4ed716b904adb95f69a9d9ad07b7" category="paragraph">アップグレードダッシュボードから、フリート全体のアップグレードの準備状況、CVEの露出、ONTAPバージョンの分布を表示し、自動化された事前チェックと事後チェックを使用して、最大10台のシステムのアップグレードを並行して計画できるようになりました。進行中のアップグレードを追跡し、フリート全体のアップグレード履歴を確認できます。ONTAPのアップグレードは、NetApp Consoleのローカル環境への導入におけるテクノロジプレビューです。<block ref="186a78527b5ea0803f5e5c4bf8a2b907" category="inline-link-rx"></block>および<block ref="fc5a0ca62465b9bc7edfa1cd129293e1" category="inline-link-rx"></block>。</block>
+  <block id="59bdfdf7c5aa6dadf6be8814c525fe4d" category="paragraph">管理機能を使用すると、アクセス、ネットワーク接続、監査、サポートデータ、移行、VMなどを含む、NetApp Consoleのローカル展開のセットアップ、保護、および保守を行うことができます。</block>
+  <block id="04342ad0ca00ed8ff26a725284ae9420" category="paragraph">リリース5.1.0では、TCPポート22、443、および6443を除く、NetApp Consoleローカル環境へのすべてのインバウンドトラフィックがブロックされます。TCPポート9083でのWebインターフェイスへのアクセスなど、他のポートを使用する統合および管理プロセスは、インストールまたはアップグレード後に動作しなくなりますが、アップグレード時に警告は表示されません。アップグレードする前に、ポート443のHTTPSなど、許可されたポートに移行してください。必要最低限のポートのみを開放しておくことで、セキュリティ体制が大幅に向上します<block ref="29b122acceece5f0b7a5e7161d2dbafd" category="inline-link-rx"></block>。</block>
 </blocks>
