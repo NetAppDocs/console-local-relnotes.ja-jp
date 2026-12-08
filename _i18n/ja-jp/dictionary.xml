@@ -265,7 +265,6 @@
   <block id="5ee6a785963193c89bfa43f16cf1e165" category="paragraph">NetApp Consoleのローカル展開の詳細については、<block ref="e835725378f44b4c4e32afb093ffbc5e" category="inline-link-rx"></block>を参照してください。</block>
   <block id="7d044ca02faad5d4a4e7a3b6689c21d9" category="section-title">Kubernetesワークロードの機能強化</block>
   <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">今回のリリースでは、NetApp Backup and RecoveryでKubernetesワークロード向けに以下の機能強化が導入されました：</block>
-  <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*エアギャップされたリソースのGAサポート*：NetApp Backup and RecoveryをNetApp Consoleのローカル環境で実行している場合、エアギャップされたKubernetesリソースを検出、保護、復元できます。この機能はプレビュー版ではなくなり、今回のリリースで一般提供が開始されました。</block>
   <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">2026年12月1日</block>
   <block id="9b49fd21b0bc257941823c76dcd0f7ef" category="paragraph">トラフィックが組織のネットワークポリシーに従うように、NetApp Consoleのローカル展開から送信されるインターネットトラフィックに対して、明示的または透過的なプロキシ サーバを設定できるようになりました。<block ref="07558127404bc9ab361b6861ce1b69d4" category="inline-link-rx"></block>。</block>
   <block id="ef4afb9fbd9622825684307da6dfbba5" category="paragraph">NetApp Consoleのローカル環境にCA署名付き証明書をインストールして、組織のセキュリティポリシーを満たすことができるようになりました。<block ref="d4d217f447e015f6195866ff1ff1d5d9" category="inline-link-rx"></block></block>
@@ -278,4 +277,5 @@
   <block id="641a4ed716b904adb95f69a9d9ad07b7" category="paragraph">アップグレードダッシュボードから、フリート全体のアップグレードの準備状況、CVEの露出、ONTAPバージョンの分布を表示し、自動化された事前チェックと事後チェックを使用して、最大10台のシステムのアップグレードを並行して計画できるようになりました。進行中のアップグレードを追跡し、フリート全体のアップグレード履歴を確認できます。ONTAPのアップグレードは、NetApp Consoleのローカル環境への導入におけるテクノロジプレビューです。<block ref="186a78527b5ea0803f5e5c4bf8a2b907" category="inline-link-rx"></block>および<block ref="fc5a0ca62465b9bc7edfa1cd129293e1" category="inline-link-rx"></block>。</block>
   <block id="59bdfdf7c5aa6dadf6be8814c525fe4d" category="paragraph">管理機能を使用すると、アクセス、ネットワーク接続、監査、サポートデータ、移行、VMなどを含む、NetApp Consoleのローカル展開のセットアップ、保護、および保守を行うことができます。</block>
   <block id="04342ad0ca00ed8ff26a725284ae9420" category="paragraph">リリース5.1.0では、TCPポート22、443、および6443を除く、NetApp Consoleローカル環境へのすべてのインバウンドトラフィックがブロックされます。TCPポート9083でのWebインターフェイスへのアクセスなど、他のポートを使用する統合および管理プロセスは、インストールまたはアップグレード後に動作しなくなりますが、アップグレード時に警告は表示されません。アップグレードする前に、ポート443のHTTPSなど、許可されたポートに移行してください。必要最低限のポートのみを開放しておくことで、セキュリティ体制が大幅に向上します<block ref="29b122acceece5f0b7a5e7161d2dbafd" category="inline-link-rx"></block>。</block>
+  <block id="b2657a761f8e49e76ff5e50e521838dc" category="list-text">*エアギャップされたリソースのGAサポート*：NetApp ConsoleローカルデプロイメントでNetApp Backup and Recoveryを実行している場合、エアギャップされたKubernetesリソースを検出、保護、復元できます。この機能はプレビュー版ではなくなり、今回のリリースで一般提供が開始されました。</block>
 </blocks>
